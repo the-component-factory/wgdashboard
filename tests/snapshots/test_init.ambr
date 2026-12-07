@@ -1,0 +1,30 @@
+# serializer version: 1
+# name: test_devices
+  list([
+    tuple(
+      '10.0.0.4/32',
+      'Peer',
+      'wg0',
+    ),
+    tuple(
+      '192.168.1.2',
+      'WGDashboard',
+      None,
+    ),
+    tuple(
+      'Laptop',
+      'Peer',
+      'wg0',
+    ),
+    tuple(
+      'Phone',
+      'Peer',
+      'wg0',
+    ),
+    tuple(
+      'wg0',
+      'WireGuard',
+      '192.168.1.2',
+    ),
+  ])
+# ---

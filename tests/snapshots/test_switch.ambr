@@ -1,0 +1,201 @@
+# serializer version: 1
+# name: test_entities[switch.10_0_0_4_32_access-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': None,
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('wgdashboard', '01JWGDASHBOARD0000000000000_wg0_dGFibGV0LXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=')]>,
+    'disabled_by': None,
+    'domain': 'switch',
+    'entity_category': <EntityCategory.CONFIG: 'config'>,
+    'entity_id': 'switch.10_0_0_4_32_access',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Access',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Access',
+    'platform': 'wgdashboard',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'access',
+    'unique_id': '01JWGDASHBOARD0000000000000_wg0_dGFibGV0LXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=_access',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_entities[switch.10_0_0_4_32_access-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: '10.0.0.4/32 Access',
+    }),
+    'context': <ANY>,
+    'entity_id': 'switch.10_0_0_4_32_access',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': 'off',
+  })
+# ---
+# name: test_entities[switch.laptop_access-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': None,
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('wgdashboard', '01JWGDASHBOARD0000000000000_wg0_bGFwdG9wLXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=')]>,
+    'disabled_by': None,
+    'domain': 'switch',
+    'entity_category': <EntityCategory.CONFIG: 'config'>,
+    'entity_id': 'switch.laptop_access',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Access',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Access',
+    'platform': 'wgdashboard',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'access',
+    'unique_id': '01JWGDASHBOARD0000000000000_wg0_bGFwdG9wLXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=_access',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_entities[switch.laptop_access-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Laptop Access',
+    }),
+    'context': <ANY>,
+    'entity_id': 'switch.laptop_access',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': 'on',
+  })
+# ---
+# name: test_entities[switch.phone_access-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': None,
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('wgdashboard', '01JWGDASHBOARD0000000000000_wg0_cGhvbmUtcHVibGljLWtleS0wMDAwMDAwMDAwMDAwMDA=')]>,
+    'disabled_by': None,
+    'domain': 'switch',
+    'entity_category': <EntityCategory.CONFIG: 'config'>,
+    'entity_id': 'switch.phone_access',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Access',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Access',
+    'platform': 'wgdashboard',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'access',
+    'unique_id': '01JWGDASHBOARD0000000000000_wg0_cGhvbmUtcHVibGljLWtleS0wMDAwMDAwMDAwMDAwMDA=_access',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_entities[switch.phone_access-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Phone Access',
+    }),
+    'context': <ANY>,
+    'entity_id': 'switch.phone_access',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': 'on',
+  })
+# ---
+# name: test_entities[switch.wg0-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': None,
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('wgdashboard', '01JWGDASHBOARD0000000000000_wg0')]>,
+    'disabled_by': None,
+    'domain': 'switch',
+    'entity_category': None,
+    'entity_id': 'switch.wg0',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': None,
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': None,
+    'platform': 'wgdashboard',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'configuration',
+    'unique_id': '01JWGDASHBOARD0000000000000_wg0_status',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_entities[switch.wg0-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'wg0',
+    }),
+    'context': <ANY>,
+    'entity_id': 'switch.wg0',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': 'on',
+  })
+# ---

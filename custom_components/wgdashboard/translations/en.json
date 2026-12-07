@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enter the URL and an API key of WGDashboard. To create an API key, open WGDashboard, go to Settings, turn on API Keys, and create a key.",
+        "data": {
+          "url": "URL",
+          "api_key": "API key"
+        },
+        "data_description": {
+          "url": "The address that you use to open WGDashboard, for example http://192.168.1.2:10086.",
+          "api_key": "An API key from the settings of WGDashboard."
+        },
+        "sections": {
+          "advanced_settings": {
+            "name": "Advanced settings",
+            "data": {
+              "verify_ssl": "Verify SSL certificate"
+            },
+            "data_description": {
+              "verify_ssl": "Turn this off if WGDashboard uses HTTPS with a self-signed certificate."
+            }
+          }
+        }
+      },
+      "reauth_confirm": {
+        "description": "WGDashboard on {name} rejected the API key. Enter a new API key.",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "An API key from the settings of WGDashboard."
+        }
+      },
+      "reconfigure": {
+        "description": "Change the URL of WGDashboard on {name}.",
+        "data": {
+          "url": "URL"
+        },
+        "data_description": {
+          "url": "The address that you use to open WGDashboard, for example http://192.168.1.2:10086."
+        },
+        "sections": {
+          "advanced_settings": {
+            "name": "Advanced settings",
+            "data": {
+              "verify_ssl": "Verify SSL certificate"
+            },
+            "data_description": {
+              "verify_ssl": "Turn this off if WGDashboard uses HTTPS with a self-signed certificate."
+            }
+          }
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication. Make sure that API Keys are turned on in the settings of WGDashboard.",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Service is already configured",
+      "reauth_successful": "Re-authentication was successful",
+      "reconfigure_successful": "Re-configuration was successful"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connected": {
+        "name": "Connected"
+      }
+    },
+    "sensor": {
+      "connected_peers": {
+        "name": "Connected peers",
+        "unit_of_measurement": "peers"
+      },
+      "data_received": {
+        "name": "Data received"
+      },
+      "data_sent": {
+        "name": "Data sent"
+      },
+      "total_peers": {
+        "name": "Total peers",
+        "unit_of_measurement": "peers"
+      }
+    },
+    "switch": {
+      "access": {
+        "name": "Access"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "An error occurred while sending the command to WGDashboard."
+    },
+    "invalid_auth": {
+      "message": "WGDashboard rejected the API key."
+    },
+    "update_failed": {
+      "message": "An error occurred while fetching data from WGDashboard."
+    }
+  }
+}
