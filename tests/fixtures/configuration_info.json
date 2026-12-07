@@ -1,0 +1,226 @@
+{
+    "status": true,
+    "message": null,
+    "data": {
+        "configurationInfo": {
+            "Status": true,
+            "Name": "wg0",
+            "PrivateKey": "cHJpdmF0ZS1rZXktb2YtdGhlLWludGVyZmFjZS0wMDA=",
+            "PublicKey": "aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=",
+            "Address": "10.0.0.1/24",
+            "ListenPort": "51820",
+            "PreUp": "",
+            "PreDown": "",
+            "PostUp": "",
+            "PostDown": "",
+            "SaveConfig": false,
+            "DataUsage": {
+                "Total": 3.75,
+                "Sent": 2.5,
+                "Receive": 1.25
+            },
+            "ConnectedPeers": 1,
+            "TotalPeers": 2,
+            "Protocol": "wg",
+            "Table": "",
+            "Info": {
+                "Description": "",
+                "OverridePeerSettings": {
+                    "DNS": "",
+                    "EndpointAllowedIPs": "",
+                    "MTU": "",
+                    "PersistentKeepalive": "",
+                    "PeerRemoteEndpoint": "",
+                    "ListenPort": ""
+                },
+                "PeerGroups": {},
+                "PeerTrafficTracking": true,
+                "PeerHistoricalEndpointTracking": true
+            }
+        },
+        "configurationPeers": [
+            {
+                "configuration": {
+                    "Status": true,
+                    "Name": "wg0",
+                    "PrivateKey": "cHJpdmF0ZS1rZXktb2YtdGhlLWludGVyZmFjZS0wMDA=",
+                    "PublicKey": "aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=",
+                    "Address": "10.0.0.1/24",
+                    "ListenPort": "51820",
+                    "PreUp": "",
+                    "PreDown": "",
+                    "PostUp": "",
+                    "PostDown": "",
+                    "SaveConfig": false,
+                    "DataUsage": {
+                        "Total": 3.75,
+                        "Sent": 2.5,
+                        "Receive": 1.25
+                    },
+                    "ConnectedPeers": 1,
+                    "TotalPeers": 2,
+                    "Protocol": "wg",
+                    "Table": "",
+                    "Info": {
+                        "Description": "",
+                        "OverridePeerSettings": {
+                            "DNS": "",
+                            "EndpointAllowedIPs": "",
+                            "MTU": "",
+                            "PersistentKeepalive": "",
+                            "PeerRemoteEndpoint": "",
+                            "ListenPort": ""
+                        },
+                        "PeerGroups": {},
+                        "PeerTrafficTracking": true,
+                        "PeerHistoricalEndpointTracking": true
+                    }
+                },
+                "id": "cGhvbmUtcHVibGljLWtleS0wMDAwMDAwMDAwMDAwMDA=",
+                "private_key": "cGVlci1wcml2YXRlLWtleS0wMDAwMDAwMDAwMDAwMDA=",
+                "DNS": "1.1.1.1",
+                "endpoint_allowed_ip": "0.0.0.0/0",
+                "name": "Phone",
+                "total_receive": 0.75,
+                "total_sent": 1.5,
+                "total_data": 2.25,
+                "endpoint": "203.0.113.5:40000",
+                "status": "running",
+                "latest_handshake": "0:00:42",
+                "allowed_ip": "10.0.0.2/32",
+                "cumu_receive": 0.25,
+                "cumu_sent": 0.5,
+                "cumu_data": 0.75,
+                "mtu": 1420,
+                "keepalive": 21,
+                "notes": "",
+                "remote_endpoint": "vpn.example.com",
+                "preshared_key": "",
+                "jobs": [],
+                "ShareLink": []
+            },
+            {
+                "configuration": {
+                    "Status": true,
+                    "Name": "wg0",
+                    "PrivateKey": "cHJpdmF0ZS1rZXktb2YtdGhlLWludGVyZmFjZS0wMDA=",
+                    "PublicKey": "aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=",
+                    "Address": "10.0.0.1/24",
+                    "ListenPort": "51820",
+                    "PreUp": "",
+                    "PreDown": "",
+                    "PostUp": "",
+                    "PostDown": "",
+                    "SaveConfig": false,
+                    "DataUsage": {
+                        "Total": 3.75,
+                        "Sent": 2.5,
+                        "Receive": 1.25
+                    },
+                    "ConnectedPeers": 1,
+                    "TotalPeers": 2,
+                    "Protocol": "wg",
+                    "Table": "",
+                    "Info": {
+                        "Description": "",
+                        "OverridePeerSettings": {
+                            "DNS": "",
+                            "EndpointAllowedIPs": "",
+                            "MTU": "",
+                            "PersistentKeepalive": "",
+                            "PeerRemoteEndpoint": "",
+                            "ListenPort": ""
+                        },
+                        "PeerGroups": {},
+                        "PeerTrafficTracking": true,
+                        "PeerHistoricalEndpointTracking": true
+                    }
+                },
+                "id": "bGFwdG9wLXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=",
+                "private_key": "cGVlci1wcml2YXRlLWtleS0wMDAwMDAwMDAwMDAwMDA=",
+                "DNS": "1.1.1.1",
+                "endpoint_allowed_ip": "0.0.0.0/0",
+                "name": "Laptop",
+                "total_receive": 0.0,
+                "total_sent": 0.0,
+                "total_data": 0.0,
+                "endpoint": "N/A",
+                "status": "stopped",
+                "latest_handshake": "No Handshake",
+                "allowed_ip": "10.0.0.3/32",
+                "cumu_receive": 0.25,
+                "cumu_sent": 0.5,
+                "cumu_data": 0.75,
+                "mtu": 1420,
+                "keepalive": 21,
+                "notes": "",
+                "remote_endpoint": "vpn.example.com",
+                "preshared_key": "",
+                "jobs": [],
+                "ShareLink": []
+            }
+        ],
+        "configurationRestrictedPeers": [
+            {
+                "configuration": {
+                    "Status": true,
+                    "Name": "wg0",
+                    "PrivateKey": "cHJpdmF0ZS1rZXktb2YtdGhlLWludGVyZmFjZS0wMDA=",
+                    "PublicKey": "aW50ZXJmYWNlLXB1YmxpYy1rZXktd2cwLTAwMDAwMDA=",
+                    "Address": "10.0.0.1/24",
+                    "ListenPort": "51820",
+                    "PreUp": "",
+                    "PreDown": "",
+                    "PostUp": "",
+                    "PostDown": "",
+                    "SaveConfig": false,
+                    "DataUsage": {
+                        "Total": 3.75,
+                        "Sent": 2.5,
+                        "Receive": 1.25
+                    },
+                    "ConnectedPeers": 1,
+                    "TotalPeers": 2,
+                    "Protocol": "wg",
+                    "Table": "",
+                    "Info": {
+                        "Description": "",
+                        "OverridePeerSettings": {
+                            "DNS": "",
+                            "EndpointAllowedIPs": "",
+                            "MTU": "",
+                            "PersistentKeepalive": "",
+                            "PeerRemoteEndpoint": "",
+                            "ListenPort": ""
+                        },
+                        "PeerGroups": {},
+                        "PeerTrafficTracking": true,
+                        "PeerHistoricalEndpointTracking": true
+                    }
+                },
+                "id": "dGFibGV0LXB1YmxpYy1rZXktMDAwMDAwMDAwMDAwMDA=",
+                "private_key": "cGVlci1wcml2YXRlLWtleS0wMDAwMDAwMDAwMDAwMDA=",
+                "DNS": "1.1.1.1",
+                "endpoint_allowed_ip": "0.0.0.0/0",
+                "name": "",
+                "total_receive": 0.0,
+                "total_sent": 0.0,
+                "total_data": 0.0,
+                "endpoint": "N/A",
+                "status": "stopped",
+                "latest_handshake": "N/A",
+                "allowed_ip": "10.0.0.4/32",
+                "cumu_receive": 0.0,
+                "cumu_sent": 0.0,
+                "cumu_data": 0.0,
+                "mtu": 1420,
+                "keepalive": 21,
+                "notes": "",
+                "remote_endpoint": "vpn.example.com",
+                "preshared_key": "",
+                "jobs": [],
+                "ShareLink": []
+            }
+        ]
+    }
+}

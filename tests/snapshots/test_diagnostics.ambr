@@ -1,0 +1,77 @@
+# serializer version: 1
+# name: test_diagnostics
+  dict({
+    'configurations': list([
+      dict({
+        'configuration': dict({
+          'address': '**REDACTED**',
+          'connected_peers': 1,
+          'data_usage': dict({
+            'received': 1.25,
+            'sent': 2.5,
+            'total': 3.75,
+          }),
+          'listen_port': '51820',
+          'name': 'wg0',
+          'protocol': 'wg',
+          'public_key': '**REDACTED**',
+          'status': True,
+          'total_peers': 2,
+        }),
+        'peers': list([
+          dict({
+            'allowed_ip': '**REDACTED**',
+            'cumu_data': 0.75,
+            'cumu_receive': 0.25,
+            'cumu_sent': 0.5,
+            'endpoint': '**REDACTED**',
+            'id': '**REDACTED**',
+            'latest_handshake': '0:00:42',
+            'name': 'Phone',
+            'restricted': False,
+            'status': 'running',
+            'total_data': 2.25,
+            'total_receive': 0.75,
+            'total_sent': 1.5,
+          }),
+          dict({
+            'allowed_ip': '**REDACTED**',
+            'cumu_data': 0.75,
+            'cumu_receive': 0.25,
+            'cumu_sent': 0.5,
+            'endpoint': '**REDACTED**',
+            'id': '**REDACTED**',
+            'latest_handshake': 'No Handshake',
+            'name': 'Laptop',
+            'restricted': False,
+            'status': 'stopped',
+            'total_data': 0.0,
+            'total_receive': 0.0,
+            'total_sent': 0.0,
+          }),
+          dict({
+            'allowed_ip': '**REDACTED**',
+            'cumu_data': 0.0,
+            'cumu_receive': 0.0,
+            'cumu_sent': 0.0,
+            'endpoint': '**REDACTED**',
+            'id': '**REDACTED**',
+            'latest_handshake': 'N/A',
+            'name': '',
+            'restricted': True,
+            'status': 'stopped',
+            'total_data': 0.0,
+            'total_receive': 0.0,
+            'total_sent': 0.0,
+          }),
+        ]),
+      }),
+    ]),
+    'entry_data': dict({
+      'api_key': '**REDACTED**',
+      'url': '**REDACTED**',
+      'verify_ssl': True,
+    }),
+    'version': 'v4.3.4',
+  })
+# ---

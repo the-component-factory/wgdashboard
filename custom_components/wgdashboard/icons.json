@@ -1,0 +1,29 @@
+{
+  "entity": {
+    "sensor": {
+      "connected_peers": {
+        "default": "mdi:account-network"
+      },
+      "data_received": {
+        "default": "mdi:download-network"
+      },
+      "data_sent": {
+        "default": "mdi:upload-network"
+      },
+      "total_peers": {
+        "default": "mdi:account-multiple"
+      }
+    },
+    "switch": {
+      "access": {
+        "default": "mdi:account-lock-open",
+        "state": {
+          "off": "mdi:account-lock"
+        }
+      },
+      "configuration": {
+        "default": "mdi:vpn"
+      }
+    }
+  }
+}
