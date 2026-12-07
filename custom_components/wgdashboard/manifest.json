@@ -2,7 +2,7 @@
   "domain": "wgdashboard",
   "name": "WGDashboard",
   "categories": [
-    "network.vpn"
+    "computers_network.routers_network"
   ],
   "codeowners": [
     "@joostlek"
